@@ -20,9 +20,9 @@ COULEUR = 0x9B5CFF
 
 # ---------- Tes réseaux ----------
 RESEAUX = {
-    "TikTok":  {"emoji": "🎵", "lien": "https://www.tiktok.com/@math_023"},
+    "TikTok":  {"emoji": "🎵", "lien": "https://www.tiktok.com/@math_0235"},
     "YouTube": {"emoji": "▶️", "lien": "https://www.youtube.com/@math_023"},
-    "Twitch":  {"emoji": "🟣", "lien": "https://www.twitch.tv/math_023"},
+    "Twitch":  {"emoji": "🟣", "lien": "https://www.twitch.tv/math_0235"},
     "Kik":     {"emoji": "💬", "lien": None, "texte": "Pseudo Kik : **math_023**"},
 }
 
